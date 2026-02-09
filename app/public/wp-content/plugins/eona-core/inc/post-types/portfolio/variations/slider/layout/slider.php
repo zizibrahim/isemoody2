@@ -1,0 +1,20 @@
+<article <?php post_class( 'qodef-portfolio-single-item qodef-e' ); ?>>
+    <div class="qodef-e-inner">
+        <?php eona_core_template_part('post-types/portfolio', 'variations/slider/layout/parts/slider'); ?>
+        <div class="qodef-e-content qodef-grid qodef-layout--template <?php echo eona_core_get_grid_gutter_classes(); ?>">
+            <div class="qodef-grid-inner clear">
+                <div class="qodef-grid-item qodef-col--9">
+					<?php eona_core_template_part( 'post-types/portfolio', 'templates/parts/post-info/content' ); ?>
+                </div>
+                <div class="qodef-grid-item qodef-col--3 qodef-portfolio-info">
+					<?php eona_core_template_part( 'post-types/portfolio', 'templates/parts/post-info/custom-fields' ); ?>
+					<?php eona_core_template_part( 'post-types/portfolio', 'templates/parts/post-info/categories' ); ?>
+                    <?php eona_core_template_part( 'post-types/portfolio', 'templates/parts/post-info/date' ); ?>
+                    <?php eona_core_template_part( 'post-types/portfolio', 'templates/parts/post-info/tags' ); ?>
+					<?php eona_core_template_part( 'post-types/portfolio', 'templates/parts/post-info/social-share' ); ?>
+                </div>
+            </div>
+        </div>
+    </div>
+	<?php eona_core_template_part( 'post-types/portfolio', 'single-navigation/templates/single-navigation' ); ?>
+</article>

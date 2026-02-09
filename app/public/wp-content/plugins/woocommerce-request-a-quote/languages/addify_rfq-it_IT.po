@@ -1,0 +1,2164 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Request a Quote for WooCommerce\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-08-07 12:20+0000\n"
+"PO-Revision-Date: 2024-09-23 13:16+0000\n"
+"Last-Translator: Admin Addiy\n"
+"Language-Team: Italian\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.5.2; wp-5.7.1"
+
+#: templates/quote/mini-quote.php:39
+msgid " items in quote"
+msgstr ""
+"\n"
+"articoli in preventivo"
+
+#: templates/quote/mini-quote-dropdown.php:163
+msgid " View Quote"
+msgstr "Visualizza preventivo"
+
+#: templates/my-account/quote-details-my-account-old-quotes.php:25
+msgid " was placed on "
+msgstr ""
+"\n"
+"è stato posizionato"
+
+#: templates/my-account/quote-list-table.php:36
+#: templates/my-account/quote-details-my-account-old-quotes.php:23
+#: templates/my-account/quote-details-my-account-old-quotes.php:25
+msgid "#"
+msgstr "#"
+
+#. %s: Attribute name.
+#: includes/class-af-r-f-q-quote.php:623
+#, php-format
+#| msgid " is a required field!"
+msgid "%s is a required field"
+msgid_plural "%s are required fields"
+msgstr[0] "è un campo obbligatorio!"
+msgstr[1] "è un campo obbligatorio!"
+
+#. %s: Label
+#: templates/emails/customer-info.php:26
+#: includes/pdf/templates/customer-info.php:23
+#, php-format
+msgid "%s:"
+msgstr "%s:"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:244
+msgid "."
+msgstr ""
+
+#: front/class-af-r-f-q-front.php:307
+#: templates/my-account/quote-details-my-account.php:36
+#: admin/settings/email-settings.php:18
+#: admin/meta-boxes/quotes/quote-status.php:19
+msgid "Accepted"
+msgstr "Accettato"
+
+#: templates/my-account/quote-list-table.php:23
+msgid "Action"
+msgstr "Azione"
+
+#: admin/meta-boxes/fields/field-attribute.php:94
+msgid ""
+"Add a unique name for each quote field. It is also used as meta_key to store "
+"values in database. Once publish, you will not be able to modify it."
+msgstr ""
+"Aggiungi un nome univoco per ogni campo dell'offerta. Viene anche utilizzato "
+"come meta_key per memorizzare i valori nel database. Una volta pubblicato, "
+"non potrai modificarlo.\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:178
+msgid "Add Comma separated file extensions. Ex. pdf,txt,jpg."
+msgstr ""
+"Aggiungi estensioni di file separate da virgole. Ex. pdf, txt, jpg.\n"
+
+#: class-addify-request-for-quote.php:207
+#: class-addify-request-for-quote.php:208
+msgid "Add New Field"
+msgstr ""
+"Aggiungi nuovo campo\n"
+
+#: class-addify-request-for-quote.php:166
+#: class-addify-request-for-quote.php:167
+msgid "Add New Rule"
+msgstr "Aggiungi nuova regola"
+
+#: admin/meta-boxes/fields/field-attribute.php:215
+msgid "Add Option(s) for fields types ( Select, Multi-Select and Radio )."
+msgstr ""
+"Aggiungi opzioni per i tipi di campo (Seleziona, Selezione multipla e Radio)."
+"\n"
+
+#: admin/meta-boxes/quotes/quote-details.php:41
+msgid "Add product"
+msgstr ""
+"Aggiungi prodotto\n"
+
+#: admin/meta-boxes/quotes/quote-details.php:78
+msgid "Add product(s)"
+msgstr ""
+"Aggiungi prodotto / i\n"
+
+#: templates/product/custom-button.php:20 templates/product/simple.php:20
+#: templates/product/simple-out-of-stock.php:20
+#: templates/product/variable.php:16
+#: admin/meta-boxes/quotes/quote-details.php:68
+#: admin/meta-boxes/rules/new-quote-rule.php:421
+msgid "Add to Quote"
+msgstr ""
+"Aggiungi a preventivo\n"
+
+#. Author of the plugin
+msgid "Addify"
+msgstr "Addify"
+
+#: admin/settings/email-settings.php:29
+msgid "Additional Message"
+msgstr "aggiuntivo"
+
+#: admin/settings/email-settings.php:15
+msgid "Admin (New Quote)"
+msgstr ""
+"Amministratore (nuovo preventivo)\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/emails-setting.php:22
+msgid "Admin/Shop manager Email Address(es)"
+msgstr ""
+"Indirizzi email amministratore / responsabile negozio\n"
+
+#: admin/meta-boxes/quotes/convert-quote-to-order.php:133
+msgid "Administrator"
+msgstr "Amministratore"
+
+#: admin/settings/tabs/emails-setting.php:26
+msgid ""
+"All admin emails that are related to our module will be sent to this email "
+"address. If this email is empty then default admin email address is used. "
+"You can add more than one email addresses separated by comma (,)."
+msgstr ""
+"Tutte le e-mail di amministrazione correlate al nostro modulo verranno "
+"inviate a questo indirizzo e-mail. Se questa e-mail è vuota, viene "
+"utilizzato l'indirizzo e-mail amministratore predefinito. Puoi aggiungere "
+"più di un indirizzo e-mail separato da una virgola (,)."
+
+#: admin/class-af-r-f-q-admin.php:135
+msgid "All Quotes"
+msgstr "Tutte le citazioni"
+
+#. Description of the plugin
+msgid ""
+"Allow customers to add product(s) to quote basket and ask for a quote by "
+"submitting a simple quote form."
+msgstr ""
+"Consenti ai clienti di aggiungere prodotti al carrello dei preventivi e "
+"chiedere un preventivo inviando un semplice modulo di preventivo.\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:185
+msgid "Allowed File Size"
+msgstr ""
+"Dimensioni file consentite\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:172
+msgid "Allowed File Types"
+msgstr ""
+"Dimensioni file consentite\n"
+
+#: admin/settings/tabs/general.php:42
+msgid ""
+"Alternatively, You can add quote basket by placing the short code [addify-"
+"mini-quote]."
+msgstr ""
+"In alternativa, puoi aggiungere il carrello delle quotazioni inserendo il "
+"codice breve [addify-mini-quote].\n"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:46
+msgid "Apply on All Products"
+msgstr ""
+
+#: admin/meta-boxes/rules/new-quote-rule.php:57
+msgid "Apply on out of stock products only."
+msgstr ""
+
+#: templates/my-account/quote-details-my-account.php:152
+#: templates/quote/quote-table.php:115
+msgid "Available on backorder"
+msgstr ""
+"Disponibile su ordinazione\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/layout.php:77
+msgid "Background Color"
+msgstr ""
+
+#: admin/meta-boxes/fields/field-attribute.php:43
+msgid "Billing Address 1"
+msgstr ""
+"Indirizzo di fatturazione 1\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:44
+msgid "Billing Address 2"
+msgstr "Indirizzo di fatturazione 2"
+
+#: admin/meta-boxes/fields/field-attribute.php:45
+msgid "Billing City"
+msgstr ""
+"Città di fatturazione\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:42
+msgid "Billing Company"
+msgstr ""
+"Società di fatturazione\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:48
+msgid "Billing Email"
+msgstr ""
+"Email di fatturazione\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:40
+msgid "Billing First Name"
+msgstr ""
+"Nome di fatturazione\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:41
+msgid "Billing Last Name"
+msgstr ""
+"Cognome di fatturazione\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:47
+msgid "Billing Phone"
+msgstr ""
+"Telefono di fatturazione\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:46
+msgid "Billing Postcode"
+msgstr ""
+"Codice postale di fatturazione\n"
+
+#: admin/class-af-r-f-q-admin.php:595
+msgid "Button Text"
+msgstr ""
+"Testo pulsante\n"
+
+#: front/class-af-r-f-q-front.php:310
+#: templates/my-account/quote-details-my-account.php:39
+#: admin/meta-boxes/quotes/quote-status.php:22
+msgid "Cancelled"
+msgstr "Annullata"
+
+#: admin/settings/email-settings.php:22
+msgid "Cancelled/Rejected"
+msgstr ""
+"Annullato / Rifiutato\n"
+
+#. %s: post type
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:164
+#, php-format
+msgid "Cannot create existing %s."
+msgstr ""
+
+#: admin/meta-boxes/rules/new-quote-rule.php:63
+msgid ""
+"Check this if you want to apply this rule for \"out of stock products\" only."
+msgstr ""
+
+#: admin/meta-boxes/rules/new-quote-rule.php:52
+msgid "Check this if you want to apply this rule on all products."
+msgstr ""
+
+#: admin/meta-boxes/fields/field-attribute.php:28
+msgid "Checkbox"
+msgstr ""
+"Casella di controllo\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/layout.php:49
+msgid "Company Address"
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/layout.php:22
+msgid "Company Logo"
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/layout.php:35
+msgid "Company Name"
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:269
+msgid "contact 7 form ID."
+msgstr ""
+
+#: templates/my-account/quote-list-table.php:66
+#: templates/my-account/quote-details-my-account.php:275
+#: admin/meta-boxes/quotes/quote-details.php:84
+msgid "Convert to Order"
+msgstr ""
+"Converti in ordine\n"
+
+#: templates/my-account/quote-details-my-account.php:72
+msgid "Converted by"
+msgstr ""
+"Convertito da\n"
+
+#: front/class-af-r-f-q-front.php:308
+#: templates/my-account/quote-details-my-account.php:37
+#: admin/meta-boxes/quotes/quote-status.php:20
+msgid "Converted to Order"
+msgstr ""
+"Convertito in ordine\n"
+
+#: admin/settings/email-settings.php:19
+msgid "Converted to Order(Admin)"
+msgstr ""
+"Convertito in ordine (amministratore)\n"
+
+#: admin/settings/email-settings.php:20
+msgid "Converted to Order(Customer)"
+msgstr ""
+"Convertito in ordine (cliente)\n"
+
+#: admin/meta-boxes/quotes/quote-details-table.php:21
+msgid "Cost"
+msgstr ""
+"Costo\n"
+
+#: templates/my-account/quote-details-my-account.php:67
+#: admin/meta-boxes/quotes/quote-status.php:29
+msgid "Current Status"
+msgstr ""
+"Stato attuale\n"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:413
+msgid "Custom Button Label"
+msgstr "Etichetta pulsante personalizzata"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:393
+msgid "Custom Button Link"
+msgstr "Collegamento pulsante personalizzato"
+
+#. ID used to identify this section and with which to register options.
+#: admin/settings/settings.php:28 admin/settings/tabs/custom-message.php:15
+msgid "Custom Messages"
+msgstr "Messaggi personalizzati"
+
+#: includes/class-af-r-f-q-quote.php:911
+msgid "Customer"
+msgstr ""
+"Cliente\n"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:511
+msgid "Customer Details filled by customer customer when submitting the form."
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:699
+msgid "Customer Email"
+msgstr "Email del cliente"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:505
+msgid "Customer ID/User ID."
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:438
+#: includes/pdf/templates/customer-info.php:16
+msgid "Customer Information"
+msgstr ""
+"informazioni per il cliente\n"
+
+#: admin/class-af-r-f-q-admin.php:698
+msgid "Customer Name"
+msgstr "Nome del cliente"
+
+#: admin/settings/tabs/button.php:40 admin/settings/tabs/button.php:135
+msgid "Customize place quote background color."
+msgstr ""
+
+#: admin/settings/tabs/button.php:26 admin/settings/tabs/button.php:121
+msgid "Customize place quote button text."
+msgstr ""
+
+#: admin/settings/tabs/button.php:54 admin/settings/tabs/button.php:149
+msgid "Customize place quote text color."
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:597 admin/class-af-r-f-q-admin.php:639
+#: admin/class-af-r-f-q-admin.php:701
+#: templates/my-account/quote-list-table.php:22
+#: admin/meta-boxes/fields/field-attribute.php:22
+msgid "Date"
+msgstr "Data"
+
+#: admin/meta-boxes/fields/field-attribute.php:23
+msgid "DateTime"
+msgstr ""
+
+#: front/class-af-r-f-q-front.php:309
+#: templates/my-account/quote-details-my-account.php:38
+#: admin/meta-boxes/quotes/quote-status.php:21
+msgid "Declined"
+msgstr ""
+"Rifiutato\n"
+
+#: admin/settings/email-settings.php:21
+msgid "Declined/Products not available"
+msgstr ""
+"Rifiutato / Prodotti non disponibili\n"
+
+#: admin/class-af-r-f-q-admin.php:635
+msgid "Default Value"
+msgstr ""
+"Valore predefinito\n"
+
+#: admin/class-af-r-f-q-admin.php:297
+msgid "Disable"
+msgstr ""
+"disattivare\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/layout.php:136
+msgid "Disable for Customers"
+msgstr ""
+
+#: admin/settings/tabs/layout.php:140
+msgid "Disable PDF download for customers in my account quotes grid."
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:244
+msgid "Disable Quote and show Add to Cart Button"
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/general.php:53
+msgid "Disable quote basket for user roles"
+msgstr ""
+"Disabilita il carrello dei preventivi per i ruoli utente\n"
+
+#: admin/settings/tabs/general.php:57
+msgid ""
+"Disable quote basket for user roles. Enable for all user roles by default."
+msgstr ""
+"Disabilita il carrello delle offerte per i ruoli utente. Abilita per tutti i "
+"ruoli utente per impostazione predefinita.\n"
+
+#: admin/class-af-r-f-q-admin.php:243
+msgid "Disable Quote Button"
+msgstr ""
+
+#: admin/meta-boxes/fields/field-attribute.php:38
+msgid "Display Name"
+msgstr ""
+"Nome da visualizzare\n"
+
+#: admin/class-af-r-f-q-admin.php:636 admin/class-af-r-f-q-admin.php:650
+msgid "Display Order"
+msgstr ""
+"Ordine di visualizzazione\n"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:425
+msgid "Display the above label on custom button, e.g \"Request a Quote\""
+msgstr ""
+"Visualizza l'etichetta sopra sul pulsante personalizzato, ad es. \"Richiedi "
+"un preventivo\""
+
+#: admin/meta-boxes/rules/new-quote-rule.php:360
+msgid "Display the above text when price is hidden, e.g \"Price is hidden\""
+msgstr ""
+"Visualizza il testo sopra quando il prezzo è nascosto, ad es. \"Il prezzo è "
+"nascosto\""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/editors-settings.php:36
+#| msgid "Enable Divi Builder Compatibility"
+msgid "Divi Builder Compatibility"
+msgstr ""
+"Abilita la compatibilità con Divi Builder\n"
+
+#: admin/meta-boxes/quotes/quote-status.php:54
+msgid "download pdf"
+msgstr ""
+
+#: class-addify-request-for-quote.php:209
+#| msgid "Email Field"
+msgid "Edit Field"
+msgstr "Abilita campo e-mail"
+
+#: class-addify-request-for-quote.php:250
+msgid "Edit Quote"
+msgstr ""
+"Modifica preventivo\n"
+
+#: class-addify-request-for-quote.php:168
+msgid "Edit Rule"
+msgstr "Modifica regola"
+
+#. ID used to identify this section and with which to register options.
+#: admin/settings/tabs/editors-settings.php:15
+msgid "Editors & Builders Settings"
+msgstr ""
+"Impostazioni di editor e costruttori\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/editors-settings.php:22
+msgid "Elementor Compatibility"
+msgstr ""
+"\n"
+"Compatibilità Elementor"
+
+#: admin/meta-boxes/fields/field-attribute.php:18
+#: admin/meta-boxes/fields/field-attribute.php:39
+msgid "Email"
+msgstr ""
+"E-mail\n"
+
+#: admin/settings/email-settings.php:40
+msgid ""
+"Email Settings for each status of quote. Messages will be display before "
+"quote table in emails."
+msgstr ""
+"Impostazioni e-mail per ogni stato del preventivo. I messaggi verranno "
+"visualizzati prima della tabella delle quotazioni nelle e-mail.\n"
+
+#: admin/settings/settings.php:32
+msgid "Emails"
+msgstr ""
+"E-mail\n"
+
+#. ID used to identify this section and with which to register options.
+#: admin/settings/tabs/emails-setting.php:15
+msgid "Emails Settings"
+msgstr ""
+"Impostazioni e-mail\n"
+
+#: admin/class-af-r-f-q-admin.php:296
+msgid "Enable"
+msgstr ""
+"Abilitare\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/general.php:22
+msgid "Enable (Out of stock)"
+msgstr ""
+"Abilita (esaurito)\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/general.php:84
+msgid "Enable Ajax add to Quote (Product Page)"
+msgstr "Abilita Ajax Aggiungi al preventivo (Pagina del prodotto)"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/general.php:98
+msgid "Enable Ajax add to Quote (Shop Page)"
+msgstr "Abilita Ajax Aggiungi al preventivo (Pagina del negozio)"
+
+#: admin/settings/tabs/editors-settings.php:54
+#| msgid ""
+#| "Enable another solution if your add to cart is not replaced by plugin "
+#| "Button"
+msgid ""
+"Enable another solution if your add to cart is not replaced by plugin Button."
+msgstr ""
+"Abilita un'altra soluzione se il tuo Aggiungi al carrello non è sostituito "
+"dal plugin Button\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/captcha-settings.php:22
+msgid "Enable Captcha"
+msgstr "Abilita Captcha"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/quote-attributes.php:84
+msgid "Enable convert to order"
+msgstr ""
+"Abilita la conversione in ordine\n"
+
+#: admin/settings/tabs/quote-attributes.php:88
+msgid ""
+"Enable convert to order for customers(Quote Status: In Process, Accepted."
+msgstr ""
+"Abilita la conversione in ordine per i clienti (Stato preventivo: In "
+"elaborazione, Accettato.\n"
+
+#: admin/settings/tabs/quote-attributes.php:102
+msgid ""
+"Enable display of quote converted (User/Admin) in my-account quote details."
+msgstr ""
+"Abilita la visualizzazione del preventivo convertito (utente / "
+"amministratore) nei dettagli del preventivo del mio account.\n"
+
+#: admin/settings/tabs/editors-settings.php:40
+msgid "Enable Divi Builder Compatibility."
+msgstr ""
+"Abilita la compatibilità con Divi Builder\n"
+
+#: admin/settings/tabs/editors-settings.php:26
+#| msgid "Enable Elementor Compatibility"
+msgid "Enable Elementor compatibility"
+msgstr ""
+"Abilita la compatibilità con Elementor\n"
+
+#: admin/settings/tabs/captcha-settings.php:26
+msgid "Enable Google reCaptcha field on the Request a Quote Form."
+msgstr "Abilita il campo Google reCaptcha nel modulo Richiedi un preventivo."
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/quote-attributes.php:36
+#| msgid "Enable offered Price"
+msgid "Enable offered price"
+msgstr ""
+"Abilita prezzo offerto\n"
+
+#: admin/settings/tabs/quote-attributes.php:41
+#| msgid "Enable offered Price and subtotal of offered price of Quote Basket"
+msgid "Enable offered price and subtotal(offered price) of quote basket."
+msgstr ""
+"Abilita il prezzo offerto e il totale parziale del prezzo offerto del "
+"carrello delle quotazioni\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/emails-setting.php:36
+msgid "Enable Pdf send to Admin by Email"
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/emails-setting.php:51
+msgid "Enable Pdf send to Customer by Email"
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/quote-attributes.php:22
+#| msgid "Enable Product Price"
+msgid "Enable product price"
+msgstr ""
+"Abilita prezzo prodotto\n"
+
+#: admin/settings/tabs/quote-attributes.php:26
+msgid "Enable product price, subtotal and total of quote basket."
+msgstr ""
+"Abilita il prezzo del prodotto, il totale parziale e il totale del carrello "
+"preventivo.\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/quote-attributes.php:98
+msgid "Enable quote converter display"
+msgstr ""
+"Abilita la visualizzazione del convertitore di preventivo\n"
+
+#: admin/settings/tabs/quote-attributes.php:74
+msgid "Enable tax calculation of quote basket items."
+msgstr ""
+"Abilita il calcolo delle imposte degli articoli del carrello delle "
+"quotazioni.\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/quote-attributes.php:70
+msgid "Enable tax Display"
+msgstr ""
+"Abilita la visualizzazione delle tasse\n"
+
+#: admin/settings/tabs/layout.php:110
+msgid "Enable Term & Conditions in pdf."
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/layout.php:106
+msgid "Enable Term and Condition"
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:292
+msgid "Enable/Disable"
+msgstr ""
+"Abilita / Disabilita\n"
+
+#: admin/settings/tabs/general.php:88
+#| msgid "Enable or Disable ajax add to quote on product page."
+msgid "Enable/Disable Ajax add to quote on product page."
+msgstr ""
+"Abilita o disabilita Ajax Aggiungi al preventivo nella pagina del prodotto."
+
+#: admin/settings/tabs/general.php:102
+#| msgid "Enable or Disable ajax add to quote on shop page."
+msgid "Enable/Disable Ajax add to quote on shop page."
+msgstr ""
+"Abilita o disabilita Ajax Aggiungi al preventivo nella pagina del negozio."
+
+#: admin/settings/email-settings.php:26
+msgid "Enable/Disable Email"
+msgstr ""
+"Abilita / Disabilita e-mail\n"
+
+#: admin/settings/tabs/general.php:26
+msgid ""
+"Enable/Disable request a quote button for out of stock products. (Note: It "
+"is compatible with simple and variable products only"
+msgstr ""
+"Abilita / Disabilita il pulsante Richiedi un preventivo per i prodotti "
+"esauriti. (Nota: è compatibile solo con prodotti semplici e variabili\n"
+
+#: admin/settings/tabs/layout.php:53
+msgid "Enter company address info."
+msgstr ""
+
+#: admin/settings/tabs/layout.php:39
+msgid "Enter Company Name."
+msgstr ""
+
+#: admin/settings/tabs/quote-attributes.php:58
+msgid ""
+"Enter number in percent to increase the offered price from standard price of "
+"product. Leave empty for standard price."
+msgstr ""
+"Immettere il numero in percentuale per aumentare il prezzo offerto dal "
+"prezzo standard del prodotto. Lascia vuoto per il prezzo standard.\n"
+
+#: admin/settings/tabs/layout.php:124
+msgid "Enter text for Term & Conditions in pdf."
+msgstr ""
+
+#: includes/class-af-r-f-q-ajax-controller.php:81
+#: includes/class-af-r-f-q-ajax-controller.php:113
+#: includes/class-af-r-f-q-ajax-controller.php:156
+#: includes/class-af-r-f-q-ajax-controller.php:195
+#: includes/class-af-r-f-q-ajax-controller.php:242
+#: includes/class-af-r-f-q-ajax-controller.php:307
+#: includes/class-af-r-f-q-ajax-controller.php:343
+#: includes/class-af-r-f-q-ajax-controller.php:380
+#: includes/class-af-r-f-q-ajax-controller.php:515
+#: includes/class-af-r-f-q-ajax-controller.php:604
+#: includes/class-af-r-f-q-ajax-controller.php:706
+#: includes/class-af-r-f-q-ajax-controller.php:840
+#: includes/class-af-r-f-q-ajax-controller.php:942
+#: includes/class-af-r-f-q-ajax-controller.php:965
+#: includes/class-af-r-f-q-ajax-controller.php:982
+#: includes/class-af-r-f-q-ajax-controller.php:999
+#: includes/class-af-r-f-q-ajax-controller.php:1016
+#: includes/class-af-r-f-q-ajax-controller.php:1033
+msgid "Failed ajax security check!"
+msgstr ""
+
+#: class-addify-request-for-quote.php:218
+msgid "Field Attributes"
+msgstr ""
+"Attributi di campo\n"
+
+#: admin/class-af-r-f-q-admin.php:466
+msgid "Field Attributes and Values"
+msgstr ""
+"Attributi e valori di campo\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:143
+msgid "Field Default Value"
+msgstr ""
+"Valore predefinito del campo\n"
+
+#: class-addify-request-for-quote.php:206
+msgid "Field for Quote Rule"
+msgstr ""
+"Campo per la regola del preventivo\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:118
+msgid "Field label"
+msgstr ""
+"Etichetta del campo\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:88
+msgid "Field Name"
+msgstr ""
+"Nome campo\n"
+
+#: admin/class-af-r-f-q-admin.php:343
+msgid "Field name should be unique for each field."
+msgstr ""
+"Il nome del campo deve essere univoco per ogni campo.\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:198
+msgid "Field Options"
+msgstr ""
+"Opzioni di campo\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:160
+msgid "Field Placeholder"
+msgstr ""
+"Segnaposto di campo\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:101
+msgid "Field Type"
+msgstr ""
+"Tipo di campo\n"
+
+#: class-addify-request-for-quote.php:205
+msgid "Fields for Request a Quote"
+msgstr ""
+"Campi per richiedere un preventivo\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:20
+msgid "File"
+msgstr "File"
+
+#: admin/meta-boxes/fields/field-attribute.php:191
+msgid "File size in bytes 1KB = 1000 bytes and 1MB = 1000000 bytes"
+msgstr ""
+"Dimensione del file in byte 1 KB = 1000 byte e 1 MB = 1000000 byte\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:35
+msgid "First Name"
+msgstr ""
+"Nome di battesimo\n"
+
+#: admin/settings/settings.php:24
+msgid "General"
+msgstr ""
+"Generale\n"
+
+#. ID used to identify this section and with which to register options.
+#: admin/settings/tabs/general.php:15
+msgid "General Settings"
+msgstr "impostazioni generali"
+
+#: templates/my-account/quote-list-table.php:81
+msgid "Go to shop"
+msgstr ""
+"Vai a fare la spesa\n"
+
+#: admin/settings/settings.php:36
+msgid "Google Captcha"
+msgstr ""
+"Google Captcha\n"
+
+#. ID used to identify this section and with which to register options.
+#: admin/settings/tabs/captcha-settings.php:15
+#| msgid "Google reCaptcha Settings"
+msgid "Google Captcha Settings"
+msgstr "Impostazioni di Google reCaptcha"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:36
+#: admin/settings/tabs/general.php:179
+msgid "Guest"
+msgstr ""
+"ospite\n"
+
+#: admin/settings/email-settings.php:28
+msgid "Heading of Email"
+msgstr ""
+"Intestazione dell'email\n"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:368
+msgid "Hide Add to Cart Button"
+msgstr "Nascondi il pulsante Aggiungi al carrello"
+
+#: admin/class-af-r-f-q-admin.php:594
+#: admin/meta-boxes/rules/new-quote-rule.php:333
+msgid "Hide Price"
+msgstr "Nascondi il prezzo"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:348
+msgid "Hide Price Text"
+msgstr "Nascondi testo prezzo"
+
+#: admin/class-af-r-f-q-admin.php:246
+msgid "Hide Quote and show Add to Cart Button"
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:245
+msgid "Hide Quote Button"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://woocommerce.com/products/request-a-quote-plugin/"
+msgstr "https://woocommerce.com/products/request-a-quote-plugin/"
+
+#. Author URI of the plugin
+msgid "https://woocommerce.com/vendor/addify/"
+msgstr ""
+
+#: admin/settings/tabs/general.php:271
+msgid "Icon and Number of items"
+msgstr ""
+"Icona e numero di elementi\n"
+
+#: front/class-af-r-f-q-front.php:306
+#: templates/my-account/quote-details-my-account.php:35
+#: admin/settings/email-settings.php:17
+#: admin/meta-boxes/quotes/quote-status.php:18
+msgid "In Process"
+msgstr ""
+"In corso\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/quote-attributes.php:53
+msgid "Increase offered price"
+msgstr ""
+"Aumenta il prezzo offerto\n"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:237
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:317
+msgid "Invalid ID."
+msgstr ""
+
+#. %s: post type
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:185
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:205
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:227
+#, php-format
+msgid "Invalid Quote ID %s."
+msgstr ""
+
+#: templates/my-account/quote-details-my-account.php:26
+msgid "Invalid quote."
+msgstr ""
+
+#. %s: Attribute name.
+#: includes/class-af-r-f-q-quote.php:613
+#, php-format
+msgid "Invalid value posted for %s"
+msgstr ""
+"Valore non valido pubblicato per %s\n"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:259
+msgid "Is add to cart button hidden?"
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:249
+msgid "Is price of product is hidden?"
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:229
+msgid "Is rule applies on all products."
+msgstr ""
+
+#: admin/meta-boxes/quotes/quote-details-table.php:20
+msgid "Item"
+msgstr ""
+"Articolo\n"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:383
+msgid "Keep Add to Cart and add a new custom button"
+msgstr ""
+"Mantieni Aggiungi al carrello e aggiungi un nuovo pulsante personalizzato"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:377
+msgid "Keep Add to Cart button and add a new Quote Button"
+msgstr ""
+"Mantieni il pulsante Aggiungi al carrello e aggiungi un nuovo pulsante "
+"Preventivo"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:533
+msgid "Key of item."
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:632
+msgid "Label"
+msgstr "Etichetta"
+
+#: admin/meta-boxes/fields/field-attribute.php:36
+msgid "Last Name"
+msgstr ""
+"Cognome\n"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:405
+msgid "Link for custom button e.g \"http://www.example.com\""
+msgstr "Link per pulsante personalizzato, ad es. \"Http://www.example.com\""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:274
+msgid "Link for custom button."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:526
+msgid "List of quote items along with Quantity and other data."
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:634
+msgid "Meta Key/ Field Name"
+msgstr ""
+"Meta chiave / nome campo\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:26
+msgid "Multi Select"
+msgstr ""
+"Selezione multipla\n"
+
+#: class-addify-request-for-quote.php:101
+msgid ""
+"must be active for this plugin to work. Please install &amp; activate "
+"WooCommerce."
+msgstr ""
+"deve essere attivo affinché questo plugin funzioni. Installa & amp; attiva "
+"WooCommerce.\n"
+
+#: class-addify-request-for-quote.php:210
+#| msgid "Name Field"
+msgid "New Field"
+msgstr "Nome campo"
+
+#: class-addify-request-for-quote.php:248
+#: class-addify-request-for-quote.php:249
+#: class-addify-request-for-quote.php:251
+msgid "New Quote"
+msgstr ""
+"Nuova citazione\n"
+
+#: class-addify-request-for-quote.php:169
+msgid "New Rule"
+msgstr "Nuova regola"
+
+#: admin/meta-boxes/fields/field-attribute.php:37
+msgid "Nickname"
+msgstr ""
+"Soprannome\n"
+
+#: admin/meta-boxes/quotes/quote-status.php:48
+#: admin/meta-boxes/rules/new-quote-rule.php:338
+msgid "No"
+msgstr "No"
+
+#: class-addify-request-for-quote.php:214
+msgid "No Field found"
+msgstr ""
+"Nessun campo trovato\n"
+
+#: class-addify-request-for-quote.php:215
+msgid "No Field found in trash"
+msgstr ""
+"Nessun campo trovato nel cestino\n"
+
+#: admin/meta-boxes/quotes/customer-info.php:138
+msgid "No file was uploaded by user."
+msgstr ""
+"Nessun file è stato caricato dall'utente.\n"
+
+#: includes/class-af-r-f-q-quote.php:948
+msgid "No item found in quote basket."
+msgstr ""
+"Nessun articolo trovato nel cestino dei preventivi.\n"
+
+#: templates/quote/mini-quote-dropdown.php:171
+#| msgid "No products in quote basket."
+msgid "No products in the Quote Basket."
+msgstr "Nessun prodotto nel carrello preventivo."
+
+#: class-addify-request-for-quote.php:255
+msgid "No Quote found"
+msgstr ""
+"Nessuna citazione trovata\n"
+
+#: class-addify-request-for-quote.php:256
+msgid "No quote found in trash"
+msgstr ""
+"Nessuna citazione trovata nel cestino\n"
+
+#: templates/my-account/quote-list-table.php:81
+msgid "No quote has been made yet."
+msgstr "Nessun preventivo è stato ancora fatto."
+
+#: class-addify-request-for-quote.php:173
+msgid "No rule found"
+msgstr "Nessuna regola trovata"
+
+#: class-addify-request-for-quote.php:174
+msgid "No rule found in trash"
+msgstr "Nessuna regola trovata nel cestino"
+
+#: admin/templates/quote-details.php:82
+msgid "Note:"
+msgstr ""
+"Nota:\n"
+
+#: admin/settings/tabs/quote-attributes.php:59
+msgid ""
+"Note: offered price will be display according to settings of cart. "
+"(including/excluding tax)"
+msgstr ""
+"Nota: il prezzo offerto verrà visualizzato in base alle impostazioni del "
+"carrello. (tasse incluse / escluse)\n"
+
+#: admin/settings/tabs/quote-attributes.php:42
+msgid ""
+"Note: offered price will be excluding tax if products prices are excluding "
+"tax and including tax if prices are including tax."
+msgstr ""
+"Nota: il prezzo offerto sarà IVA esclusa se i prezzi dei prodotti sono IVA "
+"esclusa e IVA inclusa se i prezzi sono IVA inclusa.\n"
+
+#: admin/meta-boxes/quotes/quote-details-table.php:172
+msgid ""
+"Note: Tax/Vat will be calculated on quote conversion to order but it is "
+"visible to customers."
+msgstr ""
+"Nota: IVA / IVA verranno calcolate sulla conversione del preventivo in "
+"ordine, ma sono visibili ai clienti.\n"
+
+#: admin/meta-boxes/quotes/quote-status.php:44
+msgid "Notify Customer"
+msgstr ""
+"Avvisa il cliente\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:19
+msgid "Number"
+msgstr ""
+"Numero\n"
+
+#: admin/meta-boxes/quotes/quote-details-table.php:22
+msgid "Off. Price"
+msgstr ""
+"Off. Prezzo\n"
+
+#: admin/meta-boxes/quotes/quote-details-table.php:25
+msgid "Off. Subtotal"
+msgstr ""
+"Off. totale parziale\n"
+
+#: templates/my-account/quote-details-my-account.php:87
+#: templates/my-account/quote-details-my-account.php:164
+#: templates/emails/quote-contents.php:35 templates/quote/quote-table.php:36
+#: templates/quote/quote-table.php:135
+#: includes/pdf/templates/quote-contents.php:45
+msgid "Offered Price"
+msgstr ""
+"Prezzo offerto\n"
+
+#: templates/my-account/quote-details-my-account.php:232
+#: templates/my-account/quote-details-my-account.php:233
+#: templates/quote/quote-totals-table.php:41
+#: templates/quote/quote-totals-table.php:42
+msgid "Offered Price Subtotal"
+msgstr ""
+"Subtotale prezzo offerto\n"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:573
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:607
+msgid "Offered price subtotal."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:563
+msgid "Offered Price."
+msgstr ""
+
+#: templates/my-account/quote-details-my-account.php:94
+#: templates/my-account/quote-details-my-account.php:183
+#: templates/quote/quote-table.php:43
+msgid "Offered Subtotal"
+msgstr ""
+"Subtotale offerto\n"
+
+#: admin/templates/quote-details.php:18
+msgid "Order details"
+msgstr ""
+"Dettagli dell'ordine\n"
+
+#: admin/settings/settings.php:40
+msgid "Page builders"
+msgstr ""
+"Costruttori di pagine\n"
+
+#. ID used to identify this section and with which to register options.
+#: admin/settings/settings.php:52 admin/settings/tabs/layout.php:15
+msgid "PDF Settings"
+msgstr ""
+
+#: front/class-af-r-f-q-front.php:305
+#: templates/my-account/quote-details-my-account.php:34
+#: admin/meta-boxes/quotes/quote-status.php:17
+msgid "Pending"
+msgstr ""
+"in attesa di\n"
+
+#: admin/settings/email-settings.php:16
+msgid "Pending/New Quote"
+msgstr ""
+"In attesa / Nuovo preventivo\n"
+
+#: templates/quote/addify-quote-request-page.php:158
+#: admin/settings/tabs/button.php:70
+msgid "Place Quote"
+msgstr ""
+"Posiziona citazione\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/button.php:36
+msgid "Place quote button background color"
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/button.php:50
+msgid "Place quote button color"
+msgstr ""
+
+#. ID used to identify this section and with which to register options.
+#: admin/settings/tabs/button.php:15
+msgid "Place Quote Button Settings"
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/button.php:22
+msgid "Place quote button text"
+msgstr ""
+
+#: includes/class-af-r-f-q-quote.php:576
+msgid "Please choose product options&hellip;"
+msgstr ""
+"Scegli le opzioni del prodotto & hellip;\n"
+
+#: includes/class-af-r-f-q-quote.php:941
+msgid "Post data should not be empty to create a quote."
+msgstr ""
+"I dati del post non devono essere vuoti per creare un preventivo.\n"
+
+#: templates/my-account/quote-details-my-account.php:84
+#: templates/my-account/quote-details-my-account.php:158
+#: templates/emails/quote-contents.php:30 templates/quote/quote-table.php:33
+#: templates/quote/quote-table.php:123
+#: includes/pdf/templates/quote-contents.php:40
+msgid "Price"
+msgstr "Prezzo"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:558
+msgid "Price of item."
+msgstr ""
+
+#: templates/my-account/quote-details-my-account.php:82
+#: templates/my-account/quote-details-my-account.php:133
+#: templates/my-account/quote-details-my-account-old-quotes.php:33
+#: templates/emails/quote-contents.php:23 templates/quote/quote-table.php:31
+#: templates/quote/quote-table.php:100 admin/templates/quote-details.php:24
+#: admin/templates/addify-afrfq-edit-form.php:33
+#: includes/pdf/templates/quote-contents.php:30
+#: admin/meta-boxes/quotes/quote-details.php:49
+msgid "Product"
+msgstr "Prodotto"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:538
+msgid "Product ID."
+msgstr ""
+
+#: admin/templates/addify-afrfq-edit-form.php:34
+msgid "Product SKU"
+msgstr "Prodotto SKU"
+
+#: admin/meta-boxes/quotes/quote-details-table.php:23
+msgid "Qty"
+msgstr ""
+"Qtà\n"
+
+#: templates/my-account/quote-details-my-account.php:89
+#: templates/my-account/quote-details-my-account.php:169
+#: templates/my-account/quote-details-my-account-old-quotes.php:35
+#: templates/emails/quote-contents.php:26 templates/quote/quote-table.php:38
+#: templates/quote/quote-table.php:140
+#: admin/templates/addify-afrfq-edit-form.php:35
+#: includes/pdf/templates/quote-contents.php:36
+#: admin/meta-boxes/quotes/quote-details.php:50
+msgid "Quantity"
+msgstr "Quantità"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:553
+msgid "Quantity."
+msgstr ""
+
+#: includes/pdf/templates/pdf-header.php:33
+msgid "Quotation #:"
+msgstr ""
+"Quotazione #:\n"
+
+#: class-addify-request-for-quote.php:247
+#: templates/my-account/quote-list-table.php:20
+msgid "Quote"
+msgstr "Preventivo"
+
+#: templates/my-account/quote-details-my-account-old-quotes.php:23
+#: templates/my-account/quote-details-my-account-old-quotes.php:25
+msgid "Quote "
+msgstr "Preventivo"
+
+#: admin/class-af-r-f-q-admin.php:697
+#: templates/my-account/quote-details-my-account.php:59
+msgid "Quote #"
+msgstr "Preventivo #"
+
+#: admin/meta-boxes/quotes/customer-info.php:39
+msgid "Quote #:"
+msgstr "Preventivo #:"
+
+#: admin/class-af-r-f-q-admin.php:456 admin/settings/settings.php:44
+msgid "Quote Attributes"
+msgstr ""
+"Attributi di citazione\n"
+
+#. ID used to identify this section and with which to register options.
+#: admin/settings/tabs/quote-attributes.php:15
+msgid "Quote Attributes Settings"
+msgstr ""
+"Impostazioni attributi preventivo\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/general.php:36
+msgid "Quote Basket Menu(s)"
+msgstr ""
+"Menu del cestino delle quotazioni\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/general.php:67
+msgid "Quote Basket Style"
+msgstr ""
+"Citare lo stile del cestino\n"
+
+#: admin/settings/tabs/general.php:268
+msgid "Quote Basket with Dropdown"
+msgstr ""
+"Cestino delle quotazioni con menu a discesa\n"
+
+#: admin/settings/settings.php:48
+msgid "Quote Buttons"
+msgstr ""
+
+#: includes/pdf/templates/quote-contents.php:25
+msgid "Quote Contents"
+msgstr ""
+"Contenuto della citazione\n"
+
+#: includes/class-af-r-f-q-quote.php:816
+msgid "Quote Contents are empty."
+msgstr ""
+"I contenuti della citazione sono vuoti.\n"
+
+#: includes/class-af-r-f-q-email-controller.php:403
+#: includes/class-af-r-f-q-pdf-controller.php:221
+#: templates/my-account/quote-details-my-account.php:63
+msgid "Quote Date"
+msgstr ""
+"Data preventivo\n"
+
+#: admin/class-af-r-f-q-admin.php:447
+#: templates/my-account/quote-details-my-account.php:77
+#: templates/my-account/quote-details-my-account-old-quotes.php:27
+msgid "Quote Details"
+msgstr "Dettagli preventivo"
+
+#: class-addify-request-for-quote.php:219
+msgid "Quote field published"
+msgstr ""
+"Campo preventivo pubblicato\n"
+
+#: class-addify-request-for-quote.php:220
+msgid "Quote field updated"
+msgstr ""
+"Campo preventivo aggiornato\n"
+
+#: admin/class-af-r-f-q-admin.php:143
+msgid "Quote Fields"
+msgstr ""
+"Campi citazione\n"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:3
+msgid "Quote for User Roles"
+msgstr "Preventivo per i ruoli utente"
+
+#: includes/class-af-r-f-q-quote.php:809
+msgid "Quote ID is required to convert a quote to order."
+msgstr ""
+"L'ID preventivo è necessario per convertire un preventivo in un ordine.\n"
+
+#. %s: Product name
+#: includes/class-af-r-f-q-ajax-controller.php:685
+msgid "Quote is not available for selected variation."
+msgstr ""
+"Il preventivo non è disponibile per la variazione selezionata.\n"
+
+#. %s: Product name
+#: includes/class-af-r-f-q-ajax-controller.php:819
+#, php-format
+msgid "Quote is not available for “%s”."
+msgstr ""
+"La citazione non è disponibile per \"%s\".\n"
+
+#: includes/class-af-r-f-q-quote.php:581
+msgid "Quote is not permitted for selected variation &hellip;"
+msgstr ""
+"La citazione non è consentita per la variazione selezionata & hellip;\n"
+
+#. %s: Product name
+#: includes/class-af-r-f-q-ajax-controller.php:291
+#, php-format
+msgid "Quote is not permitted for “%s”."
+msgstr ""
+"Le virgolette non sono consentite per \"%s\".\n"
+
+#: includes/class-af-r-f-q-ajax-controller.php:204
+msgid "Quote Item not found"
+msgstr ""
+
+#: includes/class-af-r-f-q-email-controller.php:399
+#: includes/class-af-r-f-q-pdf-controller.php:217
+msgid "Quote Number"
+msgstr ""
+"Numero preventivo\n"
+
+#: admin/settings/tabs/emails-setting.php:40
+msgid ""
+"Quote pdf attachment will be send to Admin as email when pdf is downloaded "
+"or qoute status updated"
+msgstr ""
+
+#: admin/settings/tabs/emails-setting.php:55
+msgid ""
+"Quote pdf attachment will be send to Customer as email when pdf is "
+"downloaded or qoute status updated"
+msgstr ""
+
+#: class-addify-request-for-quote.php:259
+#| msgid "Date Published"
+msgid "Quote published"
+msgstr "Data di pubblicazione"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:97
+msgid "Quote Rule for Selected Categories"
+msgstr "Regola di preventivo per le categorie selezionate"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:70
+msgid "Quote Rule for Selected Products"
+msgstr "Regola di preventivo per prodotti selezionati"
+
+#: class-addify-request-for-quote.php:178
+msgid "Quote rule published"
+msgstr ""
+"Regola delle quotazioni pubblicata\n"
+
+#: class-addify-request-for-quote.php:179
+msgid "Quote rule updated"
+msgstr ""
+"Regola delle quotazioni aggiornata\n"
+
+#: admin/class-af-r-f-q-admin.php:139
+msgid "Quote Rules"
+msgstr ""
+"Regole di citazione\n"
+
+#: admin/class-af-r-f-q-admin.php:700
+msgid "Quote Status"
+msgstr ""
+"Stato preventivo\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/custom-message.php:22
+msgid "Quote Submitted successfully Message"
+msgstr ""
+"Messaggio inviato con successo\n"
+
+#: templates/my-account/quote-details-my-account.php:217
+#: templates/quote/addify-quote-request-page.php:98
+msgid "Quote totals"
+msgstr ""
+"Totali delle citazioni\n"
+
+#: class-addify-request-for-quote.php:260
+#: includes/class-af-r-f-q-ajax-controller.php:479
+msgid "Quote updated"
+msgstr ""
+"Quotazione aggiornata\n"
+
+#: admin/meta-boxes/quotes/customer-info.php:51
+msgid "Quote user:"
+msgstr ""
+"Preventivo utente:\n"
+
+#: class-addify-request-for-quote.php:246 front/class-af-r-f-q-front.php:280
+#: front/class-af-r-f-q-front.php:294
+msgid "Quotes"
+msgstr "Preventivi"
+
+#: admin/meta-boxes/fields/field-attribute.php:27
+msgid "Radio"
+msgstr "Radio"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/general.php:126
+#| msgid "Redirect After Quote Submission"
+msgid "Redirect after Quote Submission"
+msgstr ""
+"Reindirizzamento dopo l'invio del preventivo\n"
+
+#: admin/settings/tabs/general.php:130
+#| msgid "Redirect to any page after Quote is submitted successfully"
+msgid "Redirect to any page after quote is submitted successfully."
+msgstr ""
+"Reindirizza a qualsiasi pagina dopo che il preventivo è stato inviato con "
+"successo\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/general.php:112
+msgid "Redirect to Quote Page"
+msgstr ""
+"Reindirizza alla pagina del preventivo\n"
+
+#: admin/settings/tabs/general.php:116
+#| msgid "Redirect to Quote page after a product added to Quote successfully."
+msgid "Redirect to quote page after a product added to quote successfully."
+msgstr ""
+"Reindirizza alla pagina del preventivo dopo che un prodotto è stato aggiunto "
+"correttamente al preventivo.\n"
+
+#: templates/quote/quote-table.php:77
+#: templates/quote/mini-quote-dropdown.php:77
+msgid "Remove this item"
+msgstr "Rimuovi questo articolo"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:374
+msgid "Replace Add to Cart button with a Quote Button"
+msgstr ""
+"Sostituisci il pulsante Aggiungi al carrello con un pulsante Preventivo"
+
+#: admin/meta-boxes/rules/new-quote-rule.php:380
+msgid "Replace Add to Cart with custom button"
+msgstr "Sostituisci Aggiungi al carrello con il pulsante personalizzato"
+
+#: class-addify-request-for-quote.php:176
+#: class-addify-request-for-quote.php:217
+#: class-addify-request-for-quote.php:258
+#: class-addify-request-for-quote.php:295 admin/class-af-r-f-q-admin.php:562
+msgid "Request a Quote"
+msgstr "Richiedi un preventivo"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/emails-setting.php:68
+msgid "Request a Quote Emails"
+msgstr ""
+"Richiedi un preventivo e-mail\n"
+
+#. Name of the plugin
+msgid "Request a Quote for WooCommerce"
+msgstr "Richiedi un preventivo per WooCommerce"
+
+#: class-addify-request-for-quote.php:165
+msgid "Request for Quote Rule"
+msgstr "Richiesta di regole di preventivo"
+
+#: class-addify-request-for-quote.php:164
+msgid "Request for Quote Rules"
+msgstr "Richiesta di regole di preventivo"
+
+#: class-addify-request-for-quote.php:294
+msgid "request-a-quote"
+msgstr "Richiedi un preventivo"
+
+#: admin/class-af-r-f-q-admin.php:301 admin/class-af-r-f-q-admin.php:638
+msgid "Required"
+msgstr "Necessaria"
+
+#: templates/quote/addify-quote-request-page.php:180
+msgid "Return To Shop"
+msgstr "Ritorna al negozio"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:239
+msgid "Rule applies on categories."
+msgstr ""
+
+#: class-addify-request-for-quote.php:177 admin/class-af-r-f-q-admin.php:596
+msgid "Rule Priority"
+msgstr "Priorità alle regole"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:195
+msgid "Rule Priority."
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:428
+msgid "Rule Settings"
+msgstr "Impostazioni delle regole"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:498
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:222
+msgid "Rule status (post status)."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:471
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:190
+msgid "Rule title."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:234
+msgid "Rules applies on products."
+msgstr ""
+
+#: class-addify-request-for-quote.php:212
+msgid "Search Field"
+msgstr ""
+"Campo di ricerca\n"
+
+#: class-addify-request-for-quote.php:253
+msgid "Search Quote"
+msgstr ""
+"Cerca preventivo\n"
+
+#: class-addify-request-for-quote.php:171
+msgid "Search Rule"
+msgstr "Regola di ricerca"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/captcha-settings.php:50
+msgid "Secret Key"
+msgstr "Chiave segreta"
+
+#: admin/meta-boxes/quotes/quote-status.php:52
+msgid "Select \"Yes\" to notify customer via email."
+msgstr ""
+"Seleziona \"Sì\" per avvisare il cliente tramite e-mail.\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:25
+msgid "Select (Dropdown)"
+msgstr ""
+"Seleziona (Dropdown)\n"
+
+#: admin/settings/tabs/layout.php:81
+msgid "Select Background Color for Layout ."
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/layout.php:63
+msgid "Select Layout"
+msgstr ""
+
+#: admin/settings/tabs/general.php:41
+#| msgid ""
+#| "Select Menu where you want to show Mini Quote Basket. If there is no menu "
+#| "then you have to create menu in WordPress menus otherwise mini quote "
+#| "basket will not show."
+msgid ""
+"Select Menu where you want to show Mini quote Basket. If there is no menu "
+"then you have to create menu in WordPress menus otherwise mini quote basket "
+"will not show."
+msgstr ""
+"Selezionare il menu in cui si desidera mostrare il Mini carrello delle "
+"quotazioni. Se non è presente alcun menu, è necessario creare un menu nei "
+"menu di WordPress, altrimenti il mini cestino dei preventivi non verrà "
+"visualizzato."
+
+#: admin/meta-boxes/rules/new-quote-rule.php:64
+msgid "Select replace quote button with add to cart in order to activate it."
+msgstr ""
+
+#: admin/settings/tabs/layout.php:67
+msgid "Select the Layout for pdf."
+msgstr ""
+
+#: admin/settings/tabs/general.php:72
+#| msgid "Select to show dropdown or icon with number of items in Basket"
+msgid "Select to show drop down or icon with number of items in Basket."
+msgstr ""
+"Selezionare per mostrare il menu a discesa o l'icona con il numero di "
+"articoli nel carrello\n"
+
+#: admin/class-af-r-f-q-admin.php:147 admin/class-af-r-f-q-admin.php:561
+msgid "Settings"
+msgstr "impostazioni"
+
+#: admin/class-af-r-f-q-admin.php:581
+msgid "Settings saved successfully."
+msgstr "Impostazioni salvate correttamente."
+
+#: templates/my-account/quote-details-my-account.php:251
+msgid "Shipping"
+msgstr ""
+
+#: admin/meta-boxes/fields/field-attribute.php:52
+msgid "Shipping Address 1"
+msgstr ""
+"Indirizzo di spedizione 1\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:53
+msgid "Shipping Address 2"
+msgstr "Indirizzo di spedizione 2"
+
+#: admin/meta-boxes/fields/field-attribute.php:54
+msgid "Shipping City"
+msgstr ""
+"Città di spedizione\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:51
+msgid "Shipping Company"
+msgstr "Compagnia di spedizione"
+
+#: templates/my-account/quote-details-my-account.php:250
+#: admin/meta-boxes/quotes/quote-details-table.php:153
+msgid "Shipping Cost"
+msgstr ""
+
+#: admin/meta-boxes/fields/field-attribute.php:57
+msgid "Shipping Email"
+msgstr "Email di spedizione"
+
+#: admin/meta-boxes/fields/field-attribute.php:49
+msgid "Shipping First Name"
+msgstr "Nome di spedizione"
+
+#: admin/meta-boxes/fields/field-attribute.php:50
+msgid "Shipping Last Name"
+msgstr "Cognome di spedizione"
+
+#: admin/meta-boxes/fields/field-attribute.php:56
+msgid "Shipping Phone"
+msgstr ""
+"Telefono di spedizione\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:55
+msgid "Shipping Postcode"
+msgstr "Codice postale di spedizione"
+
+#: admin/class-af-r-f-q-admin.php:242
+msgid "Show Quote button if rule applicable"
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:249
+msgid "show/Disable/hide/replace request a quote for above variation."
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:240
+msgid "Show/Hide/Disable Quote"
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/captcha-settings.php:36
+msgid "Site Key"
+msgstr "Chiave del sito"
+
+#: admin/meta-boxes/rules/save-rule-settings.php:18
+msgid "Site Security Violated"
+msgstr ""
+
+#: front/class-af-r-f-q-front.php:75 front/class-af-r-f-q-front.php:97
+msgid "Site security violated."
+msgstr "Sicurezza del sito violata."
+
+#: templates/my-account/quote-details-my-account-old-quotes.php:34
+#: includes/pdf/templates/quote-contents.php:33
+msgid "SKU"
+msgstr "SKU"
+
+#: templates/emails/quote-contents.php:66
+#: admin/templates/quote-items-table-row.php:36
+#: admin/meta-boxes/quotes/quote-details-table.php:79
+msgid "SKU:"
+msgstr "SKU"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/editors-settings.php:50
+msgid "Solution 2"
+msgstr "Soluzione 2"
+
+#: includes/class-af-r-f-q-quote.php:659
+msgid "Sorry, this product cannot be purchased."
+msgstr "Spiacenti, questo prodotto non può essere acquistato."
+
+#. %s: post type
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:244
+#, php-format
+msgid "Sorry, you are not allowed to delete %s."
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:637
+#: templates/my-account/quote-list-table.php:21
+msgid "Status"
+msgstr ""
+"Stato\n"
+
+#: admin/settings/email-settings.php:27
+msgid "Subject of Email"
+msgstr "Oggetto dell'email"
+
+#: templates/my-account/quote-details-my-account.php:91
+#: templates/my-account/quote-details-my-account.php:178
+#: templates/my-account/quote-details-my-account.php:224
+#: templates/quote/quote-table.php:40 templates/quote/quote-table.php:161
+#: templates/quote/quote-table.php:173
+#: templates/quote/mini-quote-dropdown.php:154
+#: admin/meta-boxes/quotes/quote-details-table.php:24
+msgid "Subtotal"
+msgstr "totale parziale"
+
+#: templates/emails/quote-contents.php:103
+msgid "Subtotal (Offered)"
+msgstr ""
+
+#: templates/quote/quote-totals-table.php:34
+#: templates/quote/quote-totals-table.php:35
+#, fuzzy
+#| msgid "Subtotal(Standard)"
+msgid "Subtotal (Standard)"
+msgstr ""
+"Totale parziale (standard)\n"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:568
+msgid "Subtotal of item."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:602
+msgid "Subtotal of Quote."
+msgstr ""
+
+#: templates/emails/quote-contents.php:93
+msgid "Subtotal( Standard)"
+msgstr ""
+
+#: includes/pdf/templates/quote-contents.php:106
+msgid "Subtotal(offered)"
+msgstr "Subtotale (offerto)"
+
+#: templates/my-account/quote-details-my-account.php:223
+#: includes/pdf/templates/quote-contents.php:95
+msgid "Subtotal(standard)"
+msgstr "Totale parziale (standard)"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/layout.php:120
+msgid "Term and Condition Text"
+msgstr ""
+
+#: admin/meta-boxes/fields/field-attribute.php:29
+#: admin/meta-boxes/fields/field-attribute.php:131
+msgid "Terms & Conditions"
+msgstr ""
+"Termini & Condizioni\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:17
+msgid "Text"
+msgstr ""
+"Testo\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/layout.php:92
+msgid "Text color for background"
+msgstr ""
+
+#: admin/settings/tabs/layout.php:96
+msgid "Text color is applied on text with background color ."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:254
+msgid "Text to replace add price of products."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:264
+msgid "Text to replace add to cart button."
+msgstr ""
+
+#: admin/meta-boxes/fields/field-attribute.php:24
+msgid "Textarea"
+msgstr "Textarea"
+
+#. %s: post type
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:261
+#, php-format
+msgid "The %s cannot be deleted."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:481
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:205
+msgid "The date the product was created, as GMT."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:476
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:200
+msgid "The date the product was created, in the site's timezone."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:492
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:216
+msgid "The date the product was last modified, as GMT."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:486
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:210
+msgid "The date the product was last modified, in the site's timezone."
+msgstr ""
+
+#: admin/settings/tabs/general.php:73
+msgid ""
+"The mini quote design may not work properly for some page builders/themes. "
+"Alternatively, you can use the icon only layout or override the mini quote "
+"template by copying it to yourtheme/woocommerce/addify/rfq/quote/mini-quote-"
+"dropdown.php"
+msgstr ""
+"Il design del mini preventivo potrebbe non funzionare correttamente per "
+"alcuni costruttori di pagine / temi. In alternativa, puoi utilizzare il "
+"layout solo icona o sovrascrivere il modello di mini preventivo copiandolo "
+"in yourtheme / woocommerce / addify / rfq / quote / mini-quote-dropdown.php\n"
+
+#: admin/settings/tabs/captcha-settings.php:54
+msgid ""
+"This is Google reCaptcha secret key, you can get this from google. Without "
+"this key google reCaptcha will not work."
+msgstr ""
+"Questa è la chiave segreta di Google reCaptcha, puoi ottenerla da Google. "
+"Senza questa chiave, Google reCaptcha non funzionerà."
+
+#: admin/settings/tabs/captcha-settings.php:40
+#| msgid ""
+#| "This is Google reCaptcha site key, you can get this from google. Without "
+#| "this key google reCaptcha will not work."
+msgid ""
+"This is Google reCaptcha site key, you can get this from Google. Without "
+"this key Google reCaptcha will not work."
+msgstr ""
+"Questa è la chiave del sito di Google reCaptcha, puoi ottenerla da Google. "
+"Senza questa chiave, Google reCaptcha non funzionerà."
+
+#: admin/settings/tabs/custom-message.php:26
+msgid ""
+"This message will appear on quote submission page, when user submit quote."
+msgstr ""
+"Questo messaggio verrà visualizzato nella pagina di invio del preventivo, "
+"quando l'utente invia il preventivo."
+
+#: admin/meta-boxes/quotes/convert-quote-to-order.php:110
+msgid "This order has been created from "
+msgstr ""
+
+#: admin/meta-boxes/quotes/quote-details.php:92
+msgid "This quote has been converted to "
+msgstr ""
+
+#: admin/settings/tabs/custom-message.php:40
+#| msgid "This text will be shown for View Quote Basket Button"
+msgid "This text will be shown for view quote basket button."
+msgstr ""
+"Questo testo verrà mostrato per il pulsante Visualizza cestino\n"
+
+#: admin/meta-boxes/quotes/quote-details-table.php:19
+msgid "Thumbnail"
+msgstr "Miniatura"
+
+#: admin/meta-boxes/fields/field-attribute.php:21
+msgid "Time"
+msgstr ""
+
+#: templates/my-account/quote-details-my-account.php:258
+#: templates/quote/quote-totals-table.php:66
+#: admin/templates/quote-details.php:25
+msgid "Total"
+msgstr "Totale"
+
+#: templates/emails/quote-contents.php:123
+#: templates/quote/quote-totals-table.php:65
+msgid "Total (Standard)"
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:583
+msgid "Total of product."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:617
+msgid "Total of Quote."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:578
+msgid "Total tax of item."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:612
+msgid "Total tax."
+msgstr ""
+
+#: templates/my-account/quote-details-my-account.php:257
+#: includes/pdf/templates/quote-contents.php:128
+msgid "Total(standard)"
+msgstr "Totale (standard)"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:595
+msgid "Totals of quote."
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:633
+msgid "Type"
+msgstr ""
+"genere\n"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:81
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:465
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:73
+#: includes/rest-api/controllers/class-af-r-f-q-rest-rules-controller.php:184
+msgid "Unique identifier for the resource."
+msgstr ""
+
+#: templates/quote/quote-table.php:191 admin/settings/tabs/button.php:165
+msgid "Update Quote"
+msgstr ""
+"Aggiorna preventivo\n"
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/button.php:131
+msgid "Update quote button background color"
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/button.php:145
+msgid "Update quote button color"
+msgstr ""
+
+#. ID used to identify this section and with which to register options.
+#: admin/settings/tabs/button.php:110
+msgid "Update Quote Button Settings"
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/button.php:117
+msgid "Update quote button text"
+msgstr ""
+
+#: admin/settings/tabs/layout.php:26
+msgid "Upload Company Logo."
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/general.php:140
+msgid "URL to Redirect"
+msgstr ""
+"URL da reindirizzare\n"
+
+#: admin/settings/tabs/general.php:144
+#| msgid "URL to Redirect after quote is submitted successfully"
+msgid "URL to redirect after quote is submitted successfully."
+msgstr ""
+"URL da reindirizzare dopo che il preventivo è stato inviato correttamente\n"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:518
+msgid "User ID."
+msgstr ""
+
+#: admin/class-af-r-f-q-admin.php:593
+msgid "User Roles"
+msgstr ""
+"Ruoli utente\n"
+
+#: admin/meta-boxes/fields/field-attribute.php:34
+msgid "Username"
+msgstr ""
+"Nome utente\n"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:543
+msgid "Variation ID."
+msgstr ""
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:548
+msgid "Variation."
+msgstr ""
+
+#: templates/my-account/quote-details-my-account.php:242
+msgid "Vat"
+msgstr ""
+"I.V.A\n"
+
+#: templates/emails/quote-contents.php:113
+#: templates/quote/quote-totals-table.php:58
+#: templates/quote/quote-totals-table.php:59
+#, fuzzy
+#| msgid "Vat(Standard)"
+msgid "Vat (Standard)"
+msgstr ""
+"Iva (standard)\n"
+
+#: templates/my-account/quote-details-my-account.php:241
+#: includes/pdf/templates/quote-contents.php:117
+msgid "Vat(standard)"
+msgstr ""
+"Iva (standard)\n"
+
+#: templates/my-account/quote-list-table.php:47
+msgid "View"
+msgstr "Visualizza"
+
+#: class-addify-request-for-quote.php:211
+msgid "View Field"
+msgstr ""
+"Visualizza campo\n"
+
+#: includes/class-af-r-f-q-email-controller.php:439
+msgid "View File"
+msgstr ""
+"Vedi il file\n"
+
+#: class-addify-request-for-quote.php:252 includes/class-af-r-f-q-quote.php:654
+#: templates/quote/mini-quote.php:26 templates/quote/mini-quote.php:36
+msgid "View Quote"
+msgstr "Vedi preventivo"
+
+#: includes/class-af-r-f-q-ajax-controller.php:586
+#: includes/class-af-r-f-q-ajax-controller.php:688
+#: includes/class-af-r-f-q-ajax-controller.php:822
+msgid "View quote"
+msgstr ""
+
+#. ID used to identify the field throughout the theme.
+#: admin/settings/tabs/custom-message.php:36
+msgid "View Quote Basket Button Text"
+msgstr ""
+"Visualizza testo pulsante cestino preventivo\n"
+
+#: class-addify-request-for-quote.php:170
+msgid "View Rule"
+msgstr "Visualizza regola"
+
+#: includes/rest-api/controllers/class-af-r-f-q-rest-quotes-controller.php:110
+msgid "Whether to bypass trash and force deletion."
+msgstr ""
+
+#: class-addify-request-for-quote.php:101
+msgid "WooCommerce Request a Quote plugin is inactive."
+msgstr ""
+"Il plug-in Richiedi un preventivo di WooCommerce non è attivo.\n"
+
+#: admin/meta-boxes/quotes/quote-status.php:49
+#: admin/meta-boxes/rules/new-quote-rule.php:339
+msgid "Yes"
+msgstr "Sì"
+
+#. %s: product name
+#: includes/class-af-r-f-q-quote.php:643
+#, php-format
+msgid "You cannot add another \"%s\" to your quote."
+msgstr ""
+"Non puoi aggiungere un altro \"% s\" al tuo preventivo.\n"
+
+#: includes/class-af-r-f-q-quote.php:1065
+msgid "Your quote has been submitted successfully."
+msgstr ""
+"Il tuo preventivo è stato inviato con successo.\n"
+
+#: templates/quote/addify-quote-request-page.php:179
+msgid "Your quote is currently empty."
+msgstr "Il tuo preventivo è attualmente vuoto."
+
+#. 1: Quote ID, 2: Order ID
+#: includes/class-af-r-f-q-quote.php:920
+#, php-format
+msgid "Your Quote# %1$s has been converted to Order# %2$s."
+msgstr ""
+"Il tuo preventivo# %1$s è stato convertito nell'ordine# %2$s.\n"
+
+#. %s: Product name
+#: includes/class-af-r-f-q-ajax-controller.php:588
+#: includes/class-af-r-f-q-ajax-controller.php:690
+#: includes/class-af-r-f-q-ajax-controller.php:824
+#, fuzzy, php-format
+#| msgid "“%s” has been added to your quote."
+msgid "“%1$s” has been added to your quote. %2$s"
+msgstr "\"%s\" è stato aggiunto al preventivo"
+
+#. %s: Product name
+#: includes/class-af-r-f-q-ajax-controller.php:895
+#, php-format
+msgid "“%s” has been removed from quote basket."
+msgstr ""
+"\"% S\" è stato rimosso dal carrello delle quotazioni.\n"
+
+#. %s: Product name
+#: includes/class-af-r-f-q-ajax-controller.php:583
+#, php-format
+msgid "“%s” has not been added to your quote."
+msgstr ""
+"\"% S\" non è stato aggiunto al preventivo.\n"

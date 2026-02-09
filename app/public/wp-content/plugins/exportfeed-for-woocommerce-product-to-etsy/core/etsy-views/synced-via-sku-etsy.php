@@ -1,0 +1,249 @@
+<?php
+
+if ( !current_user_can( 'administrator' ) && !current_user_can( 'author' ) ) {
+    return;
+}
+// Create an instance of our package class...
+$testListTable = new ETCPF_Synced_By_Sku();
+// Fetch, prepare, sort, and filter our data...
+$testListTable->etcpf_prepare_items();
+if ( function_exists( 'efwpte_fs' ) ) {
+    $fs = efwpte_fs();
+} else {
+    global $efwpte_fs;
+    $fs = $efwpte_fs;
+}
+$product_import_count = get_option( 'etsy_linked_product_import_count' );
+if ( !$product_import_count ) {
+    add_option( 'etsy_linked_product_import_count', 0 );
+    $product_import_count = 0;
+}
+$product_import_limit = get_option( 'etsy_free_plan_product_import_limit' );
+$product_import_limit = ( $product_import_limit ? $product_import_limit : 20 );
+$imported_to_woocommerce_count = get_option( 'etcpf_imported_to_woocommerce' );
+if ( !$imported_to_woocommerce_count ) {
+    add_option( 'etcpf_imported_to_woocommerce', 0 );
+    $woocommerce_product_import_count = 0;
+}
+if ( 'unlimited' !== $product_import_limit && $product_import_count >= 20 && !$fs->is_paying__premium_only() && !$fs->is_trial() || 'unlimited' !== $product_import_limit && $product_import_count >= 50 && !$fs->is_paying__premium_only() && $fs->is_trial() ) {
+    echo '<div class="wrap m-0">
+	<div class="etcpf_page_heading">
+	<div class="etcpf_card etcpf_card_sticky etcpf_card_sticky--header">
+	<div class="banner-info-price">
+	<div class="banner-content">
+		<span>Etsy Sync: Your Linked Product Limit has been reached. Please <a href="admin.php?page=etsy-export-feed-configure-pricing">upgrade to Premium version </a>for unlimited syncing of your product between WooCommerce and Etsy!</span>
+	</div>
+	</div>
+	</div>
+	</div>
+</div>';
+}
+$sku_linked_count = get_option( 'linked_sku_value_count' );
+if ( 'unlimited' !== $product_import_limit && $sku_linked_count >= 20 && !$fs->is_paying__premium_only() && !$fs->is_trial() || 'unlimited' !== $product_import_limit && $sku_linked_count >= 50 && !$fs->is_paying__premium_only() && $fs->is_trial() ) {
+    echo '<div class="wrap m-0">
+	<div class="etcpf_page_heading">
+	<div class="etcpf_card etcpf_card_sticky etcpf_card_sticky--header">
+	<div class="banner-info-price">
+	<div class="banner-content">
+		<span>Etsy Sync: Your Linked SKU Limit has been reached. Please <a href="admin.php?page=etsy-export-feed-configure-pricing">upgrade to Premium version </a>for unlimited syncing of your inventory between WooCommerce and Etsy!
+		</span>
+	</div>
+	</div>
+	</div>
+	</div>
+</div>';
+}
+$product_imported_to_woocommerce_count = get_option( 'etcpf_imported_to_woocommerce' );
+if ( 'unlimited' !== $product_import_limit && $product_imported_to_woocommerce_count >= 20 && !$fs->is_paying__premium_only() && !$fs->is_trial() || 'unlimited' !== $product_import_limit && $product_imported_to_woocommerce_count >= 50 && !$fs->is_paying__premium_only() && $fs->is_trial() ) {
+    echo '<div class="wrap m-0">
+	<div class="etcpf_page_heading">
+	<div class="etcpf_card etcpf_card_sticky etcpf_card_sticky--header">
+	<div class="banner-info-price">
+	<div class="banner-content">
+		<span>Etsy Sync: Your WooCommerce Product Import Limit have been reached. Please <a href="admin.php?page=etsy-export-feed-configure-pricing">upgrade to Premium version </a>for unlimited import of your Etsy product to WooCommerce!</span>
+	</div>
+	</div>
+	</div>
+	</div>
+</div>';
+}
+$iconurl = plugins_url( '../../images/exf-sm-logo.png', __FILE__ );
+$msg = 'Your uploaded listings are shown below';
+if ( isset( $_REQUEST['msg'] ) ) {
+    $msg = sanitize_text_field( wp_unslash( $_REQUEST['msg'] ) );
+    switch ( $_REQUEST['msg'] ) {
+        case 'a':
+            $msg = 'Products are uploaded. Please check you shop in Etsy.';
+            break;
+        case 'b':
+            $msg = 'Products failed to upload. Please check the listing below to see the errors.';
+            break;
+        case 'd':
+            $msg = 'Product are deleted successfully but not from Etsy Store.';
+            break;
+        case 'de':
+            $msg = 'Product are deleted successfully as well from Etsy Store.';
+            break;
+        case 'e':
+            $msg = ( isset( $_REQUEST['title'] ) ? sanitize_text_field( wp_unslash( $_REQUEST['title'] ) ) : '' . ' is now active in your Etsy shop' );
+            break;
+        case 'f':
+            $msg = ( isset( $_REQUEST['title'] ) ? sanitize_text_field( wp_unslash( $_REQUEST['title'] ) ) : '' . ' is now inactive in your Etsy shop' );
+            break;
+        case 'g':
+            $msg = 'Listings are now active in Etsy shop.';
+            break;
+        case 'u':
+            $msg = 'Selected Variation uploaded successfully.';
+            break;
+        case 'l':
+            $msg = 'Product Upload limit Exceeded. Please update you license.';
+        case 'np':
+            $msg = 'No Product Selected, for update.';
+            break;
+        default:
+            $msg = $msg;
+    }
+}
+?>
+
+<div class="wrap m-0">
+	<div class='etcpf_page_heading'>
+	<div class="etcpf_card etcpf_card_sticky etcpf_card_sticky--header">
+		<div class="etcpf_card_body" id="faq-header">
+				<div class="etcpf_logo_wrapper">
+					<a target="_blank" href="https://dpl.company/woocommerce-etsy-integration/">
+						<img class="exf-logo-style" src='<?php 
+echo esc_url( $iconurl );
+?>' alt="shopping cart logo">
+					</a>
+				</div>
+				<div class="etcpf_links_wrapper">
+					<button type="button" class="btn btn-outline-primary btn-sm" onclick="window.open('<?php 
+echo esc_url( 'https://exportfeed.helpscoutdocs.com/collection/536-woocommerce-etsy-integration/' );
+?>', '_blank');">
+						<?php 
+echo esc_html__( 'FAQ', 'etsy-exportfeed-strings' );
+?>
+					</button>
+					<button type="button" class="btn btn-outline-primary btn-sm" onclick="window.open('<?php 
+echo esc_url( 'https://www.exportfeed.com/contact/' );
+?>', '_blank');">
+						<?php 
+echo esc_html__( 'Contact Support', 'etsy-exportfeed-strings' );
+?>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- Modal Structure -->
+		<div id="productModal" class="modal postbox">
+			<div class="modal-content">
+				<span class="close">&times;</span>
+				<h4>Linked products/variations</h4>
+				<div id="modalBody">
+					<!-- Product details will be inserted here -->
+				</div>
+			</div>
+			<div class="modal-footer">
+				<a href="#!" class="modal-close waves-effect waves-green btn-flat"></a>
+			</div>
+		</div>
+
+
+		<div class='etcpf_page_heading etcpf_page_heading_withButton'>
+			<!-- Main flex container for Upload Etsy button and Sync button -->
+			<div class="header-flex" style="display: flex; justify-content: space-between; align-items: center;">
+
+				<!-- Left side: All Etsy Products heading and Upload button -->
+				<div class="upload-etsy-button" style="display: flex; align-items: center;">
+					<h3 style="margin-bottom: 0; margin-right: 15px;">All Etsy Products</h3> <!-- Adjusted margin-right for space -->
+					<div class="btn-wrapper">
+						<a class="btn btn-primary btn-sm" href="admin.php?page=etsy-export-feed-manage&task=custom&feedType=1">Upload Products to Etsy</a>
+					</div>
+				</div>
+
+				<!-- Right side: Sync Etsy Products button -->
+				<div class="test2">
+					<input type="button" onclick="etcpf_doReverseSync('false', 'manual')" value="Sync Etsy Products" id="showspin" class="btn btn-outline-primary btn-sm">
+				</div>
+
+			</div> <!-- End of flex container -->
+		</div>
+
+		<div style="display: none;" id="ajax-loader-cat-import">
+			<div class="loader-animation">Product Sync In Progress...</div>
+			<div id="loader-text"></div>
+			<div id="results"></div>
+		</div>
+		<div style="display: none;" id="ajax-loader-cat-variation">
+			<div class="loader-animation">Displaying Variations...</div>
+			<div id="loader-text"></div>
+		</div>
+		<div style="display: none;" id="ajax-loader-cat-woo"></div>
+		<div class="banner-info">
+			<div class="banner-content">
+				<span>These products are the Etsy Product/Variation which has same SKU in WooCommerce Product/Variation.</span>
+			</div>
+		</div>
+		<?php 
+$testListTable->etcpf_add_tabs();
+// Add tabs here
+?>
+
+		<form id="etcpf-uploaded-product-filter-synced-sku-etsy" method="get">
+			<input type="hidden" name="page" value="<?php 
+echo ( isset( $_REQUEST['page'] ) ? esc_attr( sanitize_text_field( wp_unslash( $_REQUEST['page'] ) ) ) : '' );
+?>" />
+			<input type="hidden" name="tab" value="<?php 
+echo ( isset( $_REQUEST['tab'] ) ? esc_attr( sanitize_text_field( wp_unslash( $_REQUEST['tab'] ) ) ) : '' );
+?>" />
+
+			<?php 
+// Determine the active tab
+if ( isset( $_GET['_wp_http_referer'] ) ) {
+    $referrer_ = ( isset( $_GET['_wp_http_referer'] ) ? sanitize_text_field( wp_unslash( $_GET['_wp_http_referer'] ) ) : '' );
+    $urlParts = parse_url( $referrer_ );
+    $queryString = ( isset( $urlParts['query'] ) ? $urlParts['query'] : '' );
+    parse_str( $queryString, $queryParams );
+    $current_tab = ( isset( $queryParams['tab'] ) ? $queryParams['tab'] : null );
+} else {
+    $current_tab = ( isset( $_GET['tab'] ) ? sanitize_text_field( wp_unslash( $_GET['tab'] ) ) : '' );
+}
+if ( empty( $current_tab ) ) {
+    if ( isset( $_SERVER['HTTP_REFERER'] ) ) {
+        $referrer_ = ( isset( $_SERVER['HTTP_REFERER'] ) ? sanitize_text_field( wp_unslash( $_SERVER['HTTP_REFERER'] ) ) : '' );
+        $urlParts = parse_url( $referrer_ );
+        $queryString = ( isset( $urlParts['query'] ) ? $urlParts['query'] : '' );
+        parse_str( $queryString, $queryParams );
+        $pattern = '/tab([^&]+)/';
+        $check = $queryParams['_wp_http_referer'];
+        // Check if the pattern matches in the URL string
+        if ( preg_match( $pattern, $check, $matches ) ) {
+            // Get the value of the "tab" parameter
+            $current_tab = $matches[1];
+        } else {
+            $current_tab = '';
+        }
+    }
+}
+// Display the current table based on the active tab
+$testListTable->etcpf_render_table( $current_tab );
+?>
+
+		</form>
+
+</div>
+
+<script type="text/javascript">
+	jQuery(document).ready(function () {
+		jQuery('a.activate_in_etsy').click(function (e) {
+			var activation = confirm('Do you want this item to be active in you Etsy Shop?');
+			if (!activation) {
+				e.preventDefault();
+				return;
+			}
+
+		});
+	});
+</script>

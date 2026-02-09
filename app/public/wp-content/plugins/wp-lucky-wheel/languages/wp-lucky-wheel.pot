@@ -1,0 +1,1083 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Lucky Wheel Giveaway\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-20 09:43+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.7.1; wp-6.8.2\n"
+"X-Domain: wp-lucky-wheel"
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1437
+msgid " - Premium version only"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:638
+msgid " seconds"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:646
+msgid " to be able to spin again."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:888
+msgid " to hide wheel on homepage"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1892
+msgid "\"From\" address"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1883
+msgid "\"From\" name"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:884
+msgid ""
+"\"Home page\", \"Blog page\" options above must be disabled to run these "
+"conditional tags."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:404
+msgid "*Please enter a valid email address"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:403
+msgid "*Please enter your email"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1248
+msgid "*The total Probability: "
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1833
+msgid ""
+"1, Visit <a target=\"_blank\" href=\"https://www.google."
+"com/recaptcha/admin\">page</a> to sign up for an API key pair with your "
+"Gmail account"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1837
+msgid "2, Choose reCAPTCHA v2 checkbox "
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1841
+msgid "2, Choose reCAPTCHA v3"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1843
+msgid "3, Fill in authorized domains"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1844
+msgid "4, Accept terms of service and click Register button"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1845
+msgid "5, Copy and paste the site and secret key into the above field"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:767
+msgid "Action required to open the popup"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2146
+msgid "Active Campaign"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1570
+msgid "Add Image"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:91
+msgctxt "Add new on Admin bar"
+msgid "Emails"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1468
+msgid "Adjust font size of text on the wheel by(%)"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1461
+msgid "Adjust size"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1473
+msgid "Adjust the size of the wheel by(%)"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:90
+msgctxt "Admin menu"
+msgid "Emails"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2127
+msgid "Admin Notification"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:946
+msgid "After Finishing Spinning"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:785
+msgid "After one spin, show the popup again after"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:654
+msgid "Ajax"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:655
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:657
+msgid "Ajax endpoint"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:647
+msgid "Allow to display wheel for screen less than 760px"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:411
+msgid "Allow URL Open"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:718
+msgid "Assign Page"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1257
+msgid "Auto Color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:676
+msgid "Auto reset spins"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1298
+msgid "Automatically hide wheel after"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:727
+msgid "Automatically show wheel after initial time"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1576
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2033
+msgid "Background color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1729
+msgid "Background effect"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1549
+msgid "Background image"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2018
+msgid "Base color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/plugins/9mail.php:113
+msgid "Basic"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2048
+msgid "Body background color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2064
+msgid "Body text color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1489
+msgid "Bottom - Premium version only"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:816
+msgid "Bottom Left"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:817
+msgid "Bottom Right"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2166
+msgid "Brevo (Sendinblue)"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2319
+msgid "Cancel"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1486
+msgid "Center"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:672
+msgid "Choose using white/black list"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1234
+msgid "Clone"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Collect customer's emails by spinning the lucky wheel game to get discount "
+"coupons."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1168
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1519
+msgid "Color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1265
+msgid "Color is set randomly from predefined sets for each visitor"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:910
+msgid "Conditional tags"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:982
+msgid "Country code"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:368
+msgid "Coupon Given"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:124
+msgid "Coupons"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1134
+msgid "Create a new email template"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1355
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1986
+msgid "Current date"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1194
+msgid "Custom"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1767
+msgid "Custom css"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1559
+msgid "Custom image"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:838
+msgid "Custom popup icon"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:846
+msgid "Custom popup icon background color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:842
+msgid "Custom popup icon color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:119
+msgid "Customer name"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2086
+msgid "Customer Notification"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1980
+msgid "Customer's mobile if any."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1978
+msgid "Customer's name."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1349
+msgid "Customers'name if they enter"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:693
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:744
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:760
+msgid "Days"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1558
+msgid "Default"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:949
+msgid "Design"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:89
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:574
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:958
+msgid "Email"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:575
+msgid "Email API"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1951
+msgid "Email content"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1926
+msgid "Email heading"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:548
+msgid "Email is invalid"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1901
+msgid "Email subject"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:93
+msgid "Email Subscribe"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/plugins/9mail.php:81
+msgid "Email Template"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1351
+msgid "Email that customers enter to spin"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:209
+msgid "Emails"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:367
+msgid "Emails Subcribed"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:639
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:979
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1801
+msgid "Enable"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2099
+msgid "Enable admin notification"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2142
+msgid "Enable Mailchimp"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:850
+msgid "Enable to hide the popup icon after the user closes the wheel."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:875
+msgid "Ex: !is_page(array(123,41,20))"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:387
+msgid "Export Emails"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:978
+msgid "Field"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:399
+msgid "file_get_contents"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1992
+msgid "Footer text"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:378
+msgid "From"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1362
+msgid "Frontend message if lost"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:668
+msgid "Gap between 2 spins"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:772
+msgid ""
+"Gap time before the popup icon appears after the action to trigger is done. "
+"This gap time is selected randomly within the range you add. Enter min,max "
+"time (seconds). For example: 1,2"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:696
+msgid "Gap time between 2 consecutive spins of an email"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1686
+msgid "GDPR checkbox"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1699
+msgid "GDPR message"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:571
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:712
+msgid "General"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1826
+msgid "Get Google reCAPTCHA V2 Site and Secret key"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1830
+msgid "Get Google reCAPTCHA V3 Site and Secret key"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:952
+msgid "Google reCAPTCHA"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1820
+msgid "Guide"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:849
+msgid "Hide popup icon"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:692
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:743
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:759
+msgid "Hours"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1455
+msgid "How long the wheel will spin. Valid duration from 3 to 15 seconds"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "http://villatheme.com"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2158
+msgid "Hubspot"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:492
+msgid "I agree with the term and condition"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:715
+msgid "Icon Design"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:781
+msgid "If the wheel is closed without a spin, show the popup again after"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1163
+msgid "Index"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:771
+msgid "Initial time"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:940
+msgid "Input fields"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2162
+msgid "Klaviyo"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1165
+msgid "Label"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:456
+msgid "Label cannot be empty."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1347
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1984
+msgid "Label of prize that customers win"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:123
+msgid "Labels"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:122
+msgid "Last spin"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:663
+msgid "Leave empty to not set the limit."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1307
+msgid "Left 0 to disable this feature"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:880
+msgid "Let you control on which pages Lucky Wheel Giveaway icon appears using "
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:88
+msgid "Lucky Wheel Email"
+msgstr ""
+
+#. Name of the plugin
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:201
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:202
+msgid "Lucky Wheel Giveaway"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/plugins/9mail.php:95
+msgid "Lucky Wheel Giveaway - Coupon Email"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:99
+msgid "Lucky Wheel Giveaway emails."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:580
+msgid "Lucky Wheel Giveaway Settings"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:362
+msgid "Lucky Wheel Report"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1420
+msgid ""
+"Make all wheel segments visible on desktop. By default, the wheel on desktop "
+"shows partially. Enable this option to to make it show fully."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1321
+msgid "Message if win"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2154
+msgid "Metrilo"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:814
+msgid "Middle Left"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:815
+msgid "Middle Right"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:691
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:742
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:758
+msgid "Minutes"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:120
+msgid "Mobile"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:962
+msgid "Name"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:556
+msgid "Name is required"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:409
+msgid "Name is required!"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:505
+msgid "Never"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:97
+msgid "No Email found in Trash."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:96
+msgid "No Email found."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:511
+msgid "No thanks"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1193
+msgid "Non"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/plugins/9mail.php:45
+msgid "None"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1738
+msgid "Not display wheel again"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2116
+msgid "Notification Email content"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2111
+msgid "Notification Email heading"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2107
+msgid "Notification Email subject"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:121
+msgid "Number of spins"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2316
+msgid "OK"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:980
+msgid "On mobile"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1132
+msgid "or"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:95
+msgid "Parent Email:"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:968
+msgid "Phone number"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:384
+msgid "Please agree with our term and condition."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:461
+msgid "Please enter value for custom type."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:482
+msgid "Please enter your email"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:473
+msgid "Please enter your name"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:572
+msgid "Pop-up"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:726
+msgid "Popup icon"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:832
+msgid "Popup icon position"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:833
+msgid "Position of the popup on screen"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:191
+msgid "Preview emails"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1118
+msgid "Preview Wheel"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1164
+msgid "Prize Type"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1353
+msgid "Prize value will be sent to customer."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1167
+msgid "Probability"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1490
+msgid "Random - Premium version only"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1263
+msgid "Random color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:730
+msgid "Random one of these above - Premium version only"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:508
+msgid "Remind later"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1233
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1568
+msgid "Remove"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:211
+msgid "Report"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:981
+msgid "Required"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:677
+msgid "Reset the total spins of every email to zero at a specific time"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1488
+msgid "Right - Premium version only"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:615
+msgid "Save"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:94
+msgid "Search Email"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:689
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:757
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:778
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1305
+msgid "Seconds"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1751
+msgid "Select font"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2103
+msgid "Send notification to"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2150
+msgid "SendGrid"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2170
+msgid "Sendy"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:73
+msgid "Settings"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1411
+msgid "Show full wheel"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:902
+msgid "Show only on Blog page"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:894
+msgid "Show only on Homepage"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1746
+msgid "Show text option to not display wheel again"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:728
+msgid ""
+"Show wheel after users scroll down a specific value - Premium version only"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:729
+msgid ""
+"Show wheel when users move mouse over the top to close browser - Premium "
+"version only"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:648
+msgid "Small screen"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:598
+msgid ""
+"Sorry, this email is marked as spam now. Please enter another email to "
+"continue."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1630
+msgid "Spin Wheel button"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1671
+msgid "Spin Wheel button background color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1656
+msgid "Spin Wheel button color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:395
+msgid "System Status"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1169
+msgid "Text Color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1591
+msgid "Text color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1952
+msgid ""
+"The content of email sending to customers to inform them the prize they win."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2117
+msgid "The content of emails sending to admin."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:2112
+msgid "The heading of emails sending to admin."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1934
+msgid "The heading of emails sending to customers when they win."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:664
+msgid "The number of spins per email"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1450
+msgid ""
+"The number of spins per one second. For example, if you select 10, it means "
+"the wheel spins 10 rolls in one second"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1723
+msgid "The options below will be specifically reserved for the popup."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1909
+msgid "The subject of emails sending to customers when they win."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:445
+msgid "The total probability must greater than 0!"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:441
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:449
+msgid "There must be at least 3 rows!"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:630
+msgid "This email has reach the maximum spins."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:380
+msgid "To"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1487
+msgid "Top - Premium version only"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:812
+msgid "Top Left"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:813
+msgid "Top Right"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:366
+msgid "Total Spins"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:442
+msgid "Try Your Lucky"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1806
+msgid "Turn on to use Google ReCaptcha"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:998
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1032
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1037
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1042
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1047
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/includes/data.php:328
+msgid "Unlock This Feature"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:68
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1316
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1454
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1467
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1472
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1514
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1536
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1541
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1733
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1805
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1815
+msgid "Upgrade This Feature"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:887
+msgid ""
+"Use exclamation mark(!) before a conditional to hide wheel if the "
+"conditional matched. e.g use "
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1166
+msgid "Value"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1982
+msgid "Value of prize that will be sent to customer."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1811
+msgid "Version"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1131
+msgid "View all Email templates"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:92
+msgid "View Email"
+msgstr ""
+
+#. Author of the plugin
+msgid "VillaTheme"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1537
+msgid "Wheel border color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1542
+msgid "Wheel border dot color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1510
+msgid "Wheel center background image"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1532
+msgid "Wheel center color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1606
+msgid "Wheel description"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/wp-lucky-wheel.php:61
+msgid "Wheel email settings"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1480
+msgid "Wheel pointer"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1503
+msgid "Wheel pointer color"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1492
+msgid "Wheel pointer position"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:573
+msgid "Wheel Settings"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:943
+msgid "Wheel Slides"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1425
+msgid "Wheel spin"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1312
+msgid "Winning effect"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:881
+msgid "WP's conditional tags"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1245
+msgid "You can drag and drop slices to rearrange them."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1123
+msgid ""
+"You can use <a href=\"https://1.envato.market/kj3VaN\" target=\"_blank\">"
+"9MAIL – WordPress Email Templates Designer</a> to create and customize your "
+"own email template for each prize. If no email template is selected, the "
+"default setting at <a href=\"#email\">the 'Email' tab</a> will be used."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:646
+msgid "You have to wait "
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/frontend/frontend.php:361
+msgid "You have to wait until your next spin."
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:586
+msgid "Your settings have been saved!"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1151
+msgid "{prize_quantity} - The quantity of respective prize"
+msgstr ""
+
+#: D:/git/free-version/wp-lucky-wheel/wp-lucky-wheel/admin/settings.php:1150
+msgid "{quantity_label}"
+msgstr ""
